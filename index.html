@@ -1066,7 +1066,6 @@ async function doSignup(){
   else{suc.style.display='block';suc.textContent='✅ Account created! Signing you in…';setTimeout(()=>{document.getElementById('lemail').value=email;document.getElementById('lpass').value=pass;showLogin();doLogin();},1200);}
 }
 // ===== PASSWORD RESET (Resend API) =====
-const RESEND_API_KEY = 're_LFerD9wA_BaxYVTvKSpwPhHdwg4BQrrxs';
 
 function generateResetToken(){
   return Array.from(crypto.getRandomValues(new Uint8Array(24)))
